@@ -308,7 +308,7 @@ var WUX;
                     this.internal.visible = b;
                 if (this.root instanceof HTMLElement) {
                     if (this._visible)
-                        this.root.style.display = "block";
+                        this.root.style.display = "revert";
                     else
                         this.root.style.display = "none";
                 }

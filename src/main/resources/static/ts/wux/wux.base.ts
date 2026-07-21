@@ -390,7 +390,7 @@ namespace WUX {
 			this._visible = b;
 			if (this.internal) this.internal.visible = b;
 			if (this.root instanceof HTMLElement) {
-				if (this._visible) this.root.style.display = "block"; else this.root.style.display = "none";
+				if (this._visible) this.root.style.display = "revert"; else this.root.style.display = "none";
 			}
 		}
 		get enabled(): boolean {
